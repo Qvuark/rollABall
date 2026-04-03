@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5642d8fca40b1bb44b0a57cf29b594ba
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - speedBoostPrefab: {fileID: 435136665958444762, guid: ea0e534172c5b14409105e1d78ff5ddf, type: 3}
+  - invisibilityPrefab: {fileID: 5549525797219683696, guid: d618b687de7d9274c9244211c2121b53, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
